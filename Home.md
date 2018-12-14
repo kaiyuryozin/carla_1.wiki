@@ -11,4 +11,15 @@ Repositories associated to the CARLA simulation platform:
 [Reinforcement-Learning](https://github.com/carla-simulator/reinforcement-learning): Code for running Conditional Reinforcement Learning models in CARLA  
 
 # 2019 Roadmap
-![2019 Roadmap](https://github.com/carla-simulator/carla/raw/master/Docs/img/carla_timeline.png)
+![2019 Roadmap](https://github.com/carla-simulator/carla/raw/master/Docs/img/carla_timeline.png)  
+
+私たちはCARLAの改善に引き続き取り組んでおり、地域社会からの貢献に感謝しています。  
+ 私たちの最も直接的な目標は次のとおりです。  
+
+>ラフィックシナリオのシミュレーションをサポート  
+>サポートROSインターフェース  
+>フレキシブルでユーザーフレンドリーなマップのインポートと編集を可能にする  
+>クライアント側からのすべての車両の制御  
+  クライアント側からの歩行者の制御  
+  クラウド内のトラフィックシナリオの並列シミュレーションをサポート  
+  レーダーシミュレーション  
