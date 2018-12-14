@@ -23,3 +23,11 @@ Repositories associated to the CARLA simulation platform:
   クライアント側からの歩行者の制御  
   クラウド内のトラフィックシナリオの並列シミュレーションをサポート  
   レーダーシミュレーション  
+# Building CARLA
+git cloneを使うか、このページからプロジェクトをダウンロードしてください。  
+マスターブランチには最新のフィックスとフィーチャーが含まれていることに注意してください。  
+最新の安定したコードは安定したブランチに切り替えるのが最も良いかもしれません。
+
+その後、「[Linuxでビルドする方法](http://carla.readthedocs.io/en/latest/how_to_build_on_linux)」または「[Windowsでビルドする方法](http://carla.readthedocs.io/en/latest/how_to_build_on_windows)」の指示に従ってください。
+
+残念ながら、まだMacで構築する公式の指示はありません。[問題＃150](https://github.com/carla-simulator/carla/issues/150)の進捗状況を確認してください。
