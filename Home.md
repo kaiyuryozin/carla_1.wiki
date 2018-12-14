@@ -3,12 +3,12 @@
 CARLAは、自律走行研究のためのオープンソースシミュレータです。 CARLAは、自律的な都市部の運転システムの開発、訓練、および検証を支援するために、初めから開発されました。 オープンソースのコードとプロトコルに加えて、CARLAは、この目的のために作成され、自由に使用できるオープンなデジタル資産（都市レイアウト、建物、車両）を提供します。 シミュレーションプラットフォームは、センサスイートと環境条件の柔軟な仕様をサポートしています。
 # CARLA Ecosystem
 Repositories associated to the CARLA simulation platform:
-```
-[Scenario_Runner](https://github.com/carla-simulator/scenario_runner): Engine to execute traffic scenarios in CARLA 0.9.X
-[ROS-bridge](https://github.com/carla-simulator/ros-bridge): Interface to connect CARLA 0.9.X to ROS
-[Driving-benchmarks](https://github.com/carla-simulator/driving-benchmarks): Benchmark tools for Autonomous Driving tasks
-[Imitation-Learning](https://github.com/carla-simulator/imitation-learning): Code for running Conditional Imitation Learning models in CARLA
-[Reinforcement-Learning](https://github.com/carla-simulator/reinforcement-learning): Code for running Conditional Reinforcement Learning models in CARLA
-```
+
+[Scenario_Runner](https://github.com/carla-simulator/scenario_runner): Engine to execute traffic scenarios in CARLA 0.9.X  
+[ROS-bridge](https://github.com/carla-simulator/ros-bridge): Interface to connect CARLA 0.9.X to ROS  
+[Driving-benchmarks](https://github.com/carla-simulator/driving-benchmarks): Benchmark tools for Autonomous Driving tasks  
+[Imitation-Learning](https://github.com/carla-simulator/imitation-learning): Code for running Conditional Imitation Learning models in CARLA  
+[Reinforcement-Learning](https://github.com/carla-simulator/reinforcement-learning): Code for running Conditional Reinforcement Learning models in CARLA  
+
 # 2019 Roadmap
 ![2019 Roadmap](https://github.com/carla-simulator/carla/raw/master/Docs/img/carla_timeline.png)
